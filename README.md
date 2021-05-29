@@ -1,1 +1,5 @@
-# education_institute_for_social_engineers
+# Education institute for social engineers
+
+de: Weiterbildungsinstitut für Sozialingenieure
+
+ru: Институт дополнительного образования для социальных инженеров
