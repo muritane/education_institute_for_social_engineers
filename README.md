@@ -10,5 +10,13 @@ ru: Институт дополнительного образования дл�
 
 ### Concept
 
+Example 1: https://pratt.duke.edu/sites/pratt.duke.edu/files/images/news/feature/EGR3.jpg
 <img src="https://pratt.duke.edu/sites/pratt.duke.edu/files/images/news/feature/EGR3.jpg?raw=true" height="500">
-Source: https://pratt.duke.edu/sites/pratt.duke.edu/files/images/news/feature/EGR3.jpg
+
+
+Example 2: https://live.staticflickr.com/5799/23734958339_a58b55f206_b.jpg
+<img src="https://live.staticflickr.com/5799/23734958339_a58b55f206_b.jpg?raw=true" height="500">
+
+
+Example 3: https://live.staticflickr.com/2754/4413216780_8d9852baf2_b.jpg
+<img src="https://live.staticflickr.com/2754/4413216780_8d9852baf2_b.jpg?raw=true" height="500">
