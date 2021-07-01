@@ -23,3 +23,22 @@ Example 3: https://live.staticflickr.com/2754/4413216780_8d9852baf2_b.jpg
 
 Example 4: https://live.staticflickr.com/65535/50377789918_c32c8b61ab_b.jpg
 <img src="https://live.staticflickr.com/65535/50377789918_c32c8b61ab_b.jpg?raw=true" height="500">
+
+### Plan
+
+* Lehre: Fundamentale Verständnisse über sich selbst und die Umwelt (Lernen anhand Projekte)
+* Zielgruppe: ältere Schüler
+* Raum: Werkstatt mit wissenschaftlichen Werkzeugen (Umgebung ist alles)
+* Personenanzahl: bis zu ca. 10 gleichzeitig (abhängig vom Raum)
+* Zeitplan: ca. 3 Stunden pro Tag pro Person, ca. 9 Stunden pro Woche (flexibel)
+
+### Fragen
+
+* Typ: (privater) Bildungsträger / Bildungsinstitut / ...
+* Rechtsform: gGmbH (gemeinnützige Gesellschaft mit beschränkter Haftung) / Einzelunternehmen / ...
+* Raumsuche
+* Kaptal
+* Sponsoren (Werkzeuge)
+* Marketing (Flyer, soziale Netzwerke, ...)
+
+
