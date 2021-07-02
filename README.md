@@ -27,10 +27,11 @@ Example 4: https://live.staticflickr.com/65535/50377789918_c32c8b61ab_b.jpg
 ### Plan
 
 * Lehre: Fundamentale Verständnisse über sich selbst und die Umwelt (Lernen anhand Projekte)
-* Zielgruppe: ältere Schüler
+* Zielgruppe: Schüler und Studenten
 * Raum: Werkstatt mit wissenschaftlichen Werkzeugen (Umgebung ist alles)
 * Personenanzahl: bis zu ca. 10 gleichzeitig (abhängig vom Raum)
 * Zeitplan: ca. 3 Stunden pro Tag pro Person, ca. 9 Stunden pro Woche (flexibel)
+* Ziel: Sehr bewusste und selbstverantwortliche Menschen (Selbstvertrauen durch Wissen und Erfahrung)
 
 ### Fragen
 
