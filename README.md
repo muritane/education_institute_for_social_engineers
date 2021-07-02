@@ -27,6 +27,8 @@ Example 4: https://live.staticflickr.com/65535/50377789918_c32c8b61ab_b.jpg
 ### Plan
 
 * Lehre: Fundamentale Verständnisse über sich selbst und die Umwelt (Lernen anhand Projekte)
+* Ingenieur: Wissen, wie etwas funktioniert und wie es gebaut werden kann
+* Sozial: Alles hat eine Verbindung zum Menschen
 * Zielgruppe: Schüler und Studenten
 * Raum: Werkstatt mit wissenschaftlichen Werkzeugen (Umgebung ist alles)
 * Personenanzahl: bis zu ca. 10 gleichzeitig (abhängig vom Raum)
