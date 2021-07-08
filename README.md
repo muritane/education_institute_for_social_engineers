@@ -35,12 +35,12 @@ Example 4: https://live.staticflickr.com/65535/50377789918_c32c8b61ab_b.jpg
 * Zeitplan: ca. 3 Stunden pro Tag pro Person, ca. 9 Stunden pro Woche (flexibel)
 * Ziel: Sehr bewusste und selbstverantwortliche Menschen (Selbstvertrauen durch Wissen und Erfahrung)
 
-### Fragen
+### Todo
 
 * Typ: (privater) Bildungsträger / Bildungsinstitut / ...
 * Rechtsform: gGmbH (gemeinnützige Gesellschaft mit beschränkter Haftung) / Einzelunternehmen / ...
-* Raumsuche
 * Kaptal
+* Raumsuche
 * Sponsoren (Werkzeuge)
 * Marketing (Flyer, soziale Netzwerke, ...)
 
