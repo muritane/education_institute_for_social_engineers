@@ -37,10 +37,11 @@ Example 4: https://live.staticflickr.com/65535/50377789918_c32c8b61ab_b.jpg
 
 ### Todo
 
-* Typ: (privater) Bildungsträger / Bildungsinstitut / ...
-* Rechtsform: gGmbH (gemeinnützige Gesellschaft mit beschränkter Haftung) / Einzelunternehmen / ...
+* Marketing (Presenation, Flyer, soziale Netzwerke, ...)
 * Kaptal (Miete, Werkzeuge, ...)
 * Raumsuche
-* Marketing (Flyer, soziale Netzwerke, ...)
+* Wirtschaftsmodell
+* Typ: (privater) Bildungsträger
+* Rechtsform: gGmbH (gemeinnützige Gesellschaft mit beschränkter Haftung) / Einzelunternehmen / ...
 
 
