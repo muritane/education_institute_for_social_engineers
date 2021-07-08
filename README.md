@@ -39,9 +39,8 @@ Example 4: https://live.staticflickr.com/65535/50377789918_c32c8b61ab_b.jpg
 
 * Typ: (privater) Bildungsträger / Bildungsinstitut / ...
 * Rechtsform: gGmbH (gemeinnützige Gesellschaft mit beschränkter Haftung) / Einzelunternehmen / ...
-* Kaptal
+* Kaptal (Miete, Werkzeuge, ...)
 * Raumsuche
-* Sponsoren (Werkzeuge)
 * Marketing (Flyer, soziale Netzwerke, ...)
 
 
