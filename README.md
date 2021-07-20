@@ -14,7 +14,7 @@ Example 1: https://pratt.duke.edu/sites/pratt.duke.edu/files/images/news/feature
 <img src="https://pratt.duke.edu/sites/pratt.duke.edu/files/images/news/feature/EGR3.jpg?raw=true" height="500">
 
 
-Example 2: https://live.staticflickr.com/5799/23734958339_a58b55f206_b.jpg
+<!--Example 2: https://live.staticflickr.com/5799/23734958339_a58b55f206_b.jpg
 <img src="https://live.staticflickr.com/5799/23734958339_a58b55f206_b.jpg?raw=true" height="500">
 
 
@@ -22,7 +22,7 @@ Example 3: https://live.staticflickr.com/2754/4413216780_8d9852baf2_b.jpg
 <img src="https://live.staticflickr.com/2754/4413216780_8d9852baf2_b.jpg?raw=true" height="500">
 
 Example 4: https://live.staticflickr.com/65535/50377789918_c32c8b61ab_b.jpg
-<img src="https://live.staticflickr.com/65535/50377789918_c32c8b61ab_b.jpg?raw=true" height="500">
+<img src="https://live.staticflickr.com/65535/50377789918_c32c8b61ab_b.jpg?raw=true" height="500">-->
 
 ### Plan
 
@@ -42,6 +42,23 @@ Example 4: https://live.staticflickr.com/65535/50377789918_c32c8b61ab_b.jpg
 * Raumsuche
 * Wirtschaftsmodell
 * Typ: (privater) Bildungsträger
-* Rechtsform: gGmbH (gemeinnützige Gesellschaft mit beschränkter Haftung) / Einzelunternehmen / ...
+* Rechtsform: GmbH (Gesellschaft mit beschränkter Haftung) / Einzelunternehmen / ...
 
+### Themen
+● Intellektuelle Minderheit
+● Ich weiß es nicht
+● Fragen stellen: Warum? Wieso?
+● Eindeutige Sprache ←→ Physische Referenz
+● Informationsrelevanz
+● Menschen-zentrierter Ansatz
+● Mensch-Umgebung Interaktion
+● Sensorische Wahrnehmungsgrenzen
+● Effizienz ~ Schönheit
+● Kreativität: Salience → Default → Executive
+● Beruf: Problemlöser oder Generalist
+● Einzige Konstante: Änderung
+● Verstehen statt auswendig lernen
+● Informationsverifizierung
+● Stressresistenz, Fehlertoleranz
+● Gegenseitige Abhängigkeit der Menschen
 
